@@ -1,0 +1,28 @@
+{
+  "name": "@ripleysnest/uk-postcode-sdlt",
+  "version": "1.0.0",
+  "description": "Zero-dependency UK postcode area decoder (all 124 areas) and 2026 England/NI SDLT, Scotland LBTT, and Wales LTT calculator with stdio MCP server.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "uk-postcode-sdlt-mcp": "./bin/mcp-server.js"
+  },
+  "homepage": "https://askpostcode.co.uk/postcode-districts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ripleysnest-star/uk-postcode-sdlt-mcp.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ap",
+    "uk-postcode-sdlt-mcp"
+  ]
+}

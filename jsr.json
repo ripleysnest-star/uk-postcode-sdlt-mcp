@@ -1,0 +1,5 @@
+{
+  "name": "@ripleysnest/uk-postcode-sdlt",
+  "version": "1.0.0",
+  "exports": "./src/index.js"
+}
